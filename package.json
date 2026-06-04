@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://prachxyz.github.io/training-tracker-dashboard",
+  "homepage": "https://prachxyz.github.io/CPFTraining-tracker-dashboard",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: '/training-tracker-dashboard/',
+  base: '/CPFTraining-tracker-dashboard/',
   plugins: [
     react(),
     tailwindcss(),
